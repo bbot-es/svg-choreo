@@ -1,0 +1,25 @@
+{
+  "name": "svg-choreo",
+  "version": "0.1.0",
+  "description": "Declarative, layer-aware SVG choreography for the web.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.js && node --check src/svg-choreo.js"
+  },
+  "keywords": ["svg", "animation", "choreography", "motion", "svgjs"],
+  "author": "Ricardo Benitez",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/team-party/svg-choreo.git"
+  },
+  "bugs": {"url": "https://gitlab.com/team-party/svg-choreo/-/issues"},
+  "homepage": "https://gitlab.com/team-party/svg-choreo",
+  "peerDependencies": {"@svgdotjs/svg.js": "^3.2.0"},
+  "peerDependenciesMeta": {"@svgdotjs/svg.js": {"optional": true}}
+}
