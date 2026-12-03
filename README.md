@@ -68,6 +68,28 @@ stopFollowing();
 
 [`demo/`](demo/) contains a BitBot character demo. It is an example asset only; the package API has no BitBot dependency.
 
+## Contributing
+
+`svg-choreo` is released as a small public utility, with no product or service
+behind it. Contributions are especially welcome in four areas: browser
+compatibility, accessible motion, small reproducible examples, and new actions
+that keep choreography declarative and independent of a particular character.
+
+Please open an issue before a larger change. A useful report includes a minimal
+inline SVG, the layer IDs it uses, the desired final state, and the browser and
+operating system where it was tested. Do not include proprietary artwork unless
+you have permission to publish it.
+
+The engine should remain framework-free, preserve `prefers-reduced-motion`, and
+keep product-specific choreography outside the package.
+
+## Security and community
+
+Please report security-sensitive problems privately through GitHub rather than
+including exploit details in a public issue. Discussions must remain respectful;
+harassment, discrimination, personal data and unrelated promotion are not
+welcome.
+
 ## License
 
 MIT © Ricardo Benitez
